@@ -1,0 +1,1 @@
+Four Dots OS is a(n) (under development) project by [@kkCoder111](https://github.com/kkCoder111/) and [@directlight](https://github.com/directlight).
