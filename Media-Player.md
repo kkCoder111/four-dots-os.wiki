@@ -1,0 +1,1 @@
+The Media Player is a fundamental application introduced in the pre-Milestone 1 stage of Four Dots OS development. When originally introduced, it allowed for playing music.
