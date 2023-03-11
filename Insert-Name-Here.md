@@ -1,0 +1,1 @@
+If a link led you here, the link does not point to the correct place. You should try going to the Wiki [homepage](https://github.com/kkCoder111/four-dots-os/wiki/Home/) or using the page navigation to find what you need.
