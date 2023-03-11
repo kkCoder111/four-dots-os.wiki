@@ -6,6 +6,6 @@ Four Dots OS is a web OS that is currently in development. Features could break.
 * One column start menu
 * Workbar
 * Terminal
-* Media Player (FDMP)
+* [Media Player](/Media-Player/)
 ## Future announced features
 This list coming soon!
